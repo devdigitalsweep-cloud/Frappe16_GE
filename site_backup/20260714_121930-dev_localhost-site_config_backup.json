@@ -1,0 +1,15 @@
+{
+ "db_name": "_847ebb2780ad4f77",
+ "db_password": "2zIfesNBZtmueAgc",
+ "db_type": "mariadb",
+ "db_user": "_847ebb2780ad4f77",
+ "developer_mode": 1,
+ "installed_apps": [
+  "frappe",
+  "erpnext",
+  "hrms",
+  "india_compliance",
+  "oil_distribution"
+ ],
+ "socketio_port": 0
+}

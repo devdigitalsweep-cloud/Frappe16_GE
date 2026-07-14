@@ -1,0 +1,41 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "16.23.0"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "d47aa4917a7eec2be2031b7dc94188c196c34cfa",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "16.23.1"
+    },
+    "hrms": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "1e1d96c1878ce46cfdc40bee36ee05d9cc13bd24",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "16.10.0"
+    },
+    "india_compliance": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "a54537c1ac2f55d689e91060fe97367de2574fdb",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "16.6.1"
+    }
+}
